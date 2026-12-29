@@ -1,0 +1,20 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Prime Stables yard planner | Lay out your yard</title><meta name="description" content="Lay out a timber stable yard box by box, see it in a field, step inside a stable and send the layout to Prime Stables for a quote.">
+<meta property="og:title" content="Lay out your yard"><meta property="og:description" content="Stables, tack room and hay barn, box by box, in 3D."><meta property="og:image" content="https://cauacaetano.github.io/primestables-yard-planner/previa.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icone.png"><link rel="preload" href="yard.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="peca.css"><link rel="stylesheet" href="s.css"></head><body>
+<header><a href="#yard" class="mk"><img src="logo.webp" alt="Prime Stables" width="360" height="200"></a><nav aria-label="Planner"><a href="#front">The front</a><a href="#ranges">Ranges</a><a href="#roofs">Roofs</a></nav><a href="#quote" class="ct">Request a quote</a></header>
+<main>
+<section id="yard" class="heroi"><div id="palco"><canvas role="img" aria-label="Timber stable yard in a field"></canvas><p class="falha" hidden>This browser can't show the 3D view. The plan and the quote form still work.</p></div>
+ <h1>Lay out <br>your yard</h1>
+ <div class="ver"><div role="group" aria-label="View"><button type="button" data-vista="fora">Outside</button><button type="button" data-vista="dentro">Inside</button></div><div role="group" aria-label="Light"><button type="button" data-hora="day">Day</button><button type="button" data-hora="eve">Evening</button></div></div>
+ <p class="puxe">Pull the black square to add stables. Drag the yard to move it.</p>
+</section>
+<section class="planta" aria-label="Floor plan"><div id="plano"></div><div id="caixa"></div></section>
+<section id="front" class="frente"><h2 class="so">The whole front, end to end</h2><div class="rolo" tabindex="0" aria-label="Front elevation, scrolls sideways on a small screen"><div class="fio"><canvas id="elev" width="2600" height="420" role="img" aria-label="Front elevation"></canvas><div id="cotas"></div></div><div id="alt"></div></div><div id="acab"></div></section>
+<section id="ranges" class="gamas"><h2 class="so">Prime, Royal and Premier</h2><div id="gamas"></div></section>
+<section id="roofs" class="telhas"><h2 class="so">Roof covering</h2><div id="telhas"></div><div id="nomes"></div></section>
+<section id="quote" class="porta"><div class="ceu" role="img" aria-label="A bay horse grazing in a paddock, seen over a stable door"></div><div class="folha"><div class="res"><h2>Plan your <br>stable yard</h2><ul id="lista"></ul><p class="lk"><label for="link">Link to this yard</label><input id="link" readonly><button type="button" id="copia">Copy</button></p></div>
+ <form id="envia" data-to="info@primestables.co.uk"><label><span>Name</span><input name="nome" autocomplete="name" required></label><label><span>Email</span><input name="email" type="email" autocomplete="email" required></label><label class="me"><span>Phone</span><input name="fone" type="tel" autocomplete="tel"></label><label class="me"><span>Postcode</span><input name="cep" autocomplete="postal-code" required></label><label><span>Your project</span><textarea name="obs" rows="3"></textarea></label><button class="bt">Send enquiry</button><p id="ok" role="status"></p></form></div></section>
+</main>
+<footer><p>Working proposal made for Prime Stables with the sizes and specifications shown on primestables.co.uk, read in December 2026. It is not an official Prime Stables page. The field and the paddock are sample scenes, and heights are worked out from the roof pitch.</p></footer>
+<p id="fala" class="so" aria-live="polite"></p><script type="module" src="app.js"></script></body></html>
