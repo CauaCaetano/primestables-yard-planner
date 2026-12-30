@@ -4,11 +4,12 @@
 <link rel="icon" href="icone.png"><link rel="preload" href="yard.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="peca.css"><link rel="stylesheet" href="s.css"></head><body>
 <header><a href="#yard" class="mk"><img src="logo.webp" alt="Prime Stables" width="360" height="200"></a><a href="#quote" class="ct">Request a quote</a></header>
 <main>
-<section id="yard" class="heroi"><div id="palco"><canvas role="img" aria-label="Timber stable yard in a field"></canvas><p class="falha" hidden>This browser can't show the 3D view. The plan and the quote form still work.</p></div>
+<section id="yard" class="heroi"><div id="palco"><canvas role="img" aria-label="Timber stable yard"></canvas><p class="falha" hidden>This browser can't show the 3D view. The plan and the quote form still work.</p></div>
  <h1>Lay out <br>your yard</h1>
  <button type="button" id="sai" data-vista="fora" hidden>Step outside</button>
 </section>
 <section class="planta" aria-label="Floor plan"><div id="plano"></div><div id="caixa"></div></section>
+<section class="local" id="place" aria-label="Your yard in a paddock"><div class="topo"><h2>See it in a paddock</h2><p>The yard you are laying out, at its real size on open grass with a 1.3 m rail fence behind it. Drag it to try another spot.</p></div><canvas role="img"></canvas><div class="vira"><button type="button" data-vira="-1">Turn left</button><button type="button" data-vira="1">Turn right</button></div></section>
 <section id="front" class="frente"><h2 class="so">The whole front, end to end</h2><div class="rolo" tabindex="0" aria-label="Front elevation, scrolls sideways on a small screen"><div class="fio"><canvas id="elev" width="2600" height="420" role="img" aria-label="Front elevation"></canvas><div id="cotas"></div></div><div id="alt"></div></div></section>
 <section id="ranges" class="gamas"><h2 class="so">Prime, Royal and Premier</h2><div id="gamas"></div></section>
 <section id="roofs" class="telhas"><h2 class="so">Roof covering</h2><div id="telhas"></div><div id="nomes"></div><div id="acab"></div></section>
@@ -16,5 +17,5 @@
  <form id="envia" data-to="info@primestables.co.uk"><label><span>Name</span><input name="nome" autocomplete="name" required></label><label><span>Email</span><input name="email" type="email" autocomplete="email" required></label><label><span>Your project</span><textarea name="obs" rows="2"></textarea></label><button class="bt">Send enquiry</button><p id="ok" role="status"></p></form></div></section>
 <section class="resumo" aria-label="Your yard"><ul id="lista"></ul><p class="lk"><label for="link">Link to this yard</label><input id="link" readonly><button type="button" id="copia">Copy</button></p></section>
 <p class="oficio"><span>Bespoke timber stables</span><span>Design</span><span>Build</span><span>Install</span><span>England</span></p></main>
-<footer><p>Working proposal made for Prime Stables with the sizes and specifications shown on primestables.co.uk, read in December 2026. It is not an official Prime Stables page. The courtyard, the paddock, the horse, the planters, the three stable fronts and the roof samples are generated pictures, and heights are worked out from the roof pitch.</p></footer>
+<footer><p>Working proposal made for Prime Stables with the sizes and specifications shown on primestables.co.uk, read in December 2026. It is not an official Prime Stables page. The paddocks, the horse, the planters, the three stable fronts and the roof samples are generated pictures, and heights are worked out from the roof pitch.</p></footer>
 <p id="fala" class="so" aria-live="polite"></p><script type="module" src="app.js"></script></body></html>

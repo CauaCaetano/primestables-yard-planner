@@ -55,3 +55,6 @@ form{gap:9px}form span{text-transform:uppercase;letter-spacing:.12em;font-size:1
 @media(min-width:1000px) and (max-width:1600px){#gamas{gap:0 4px;padding:0 1vw;grid-template-columns:auto auto auto;justify-content:space-between}.gm{gap:0 .7vw}.gm img,.gm .ha{height:calc(var(--h)*4.3vw)}.gm h3{font-size:2.95vw}.gm li{font-size:clamp(13.500px,1.2vw,18px);white-space:nowrap}.gm .ha{margin-right:50px}}
 .telhas{padding-bottom:0}@media(min-width:1251px){.porta{min-height:750px}}@media(min-width:1000px){.folha{align-content:end}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+.local{background:var(--p)}.local .topo{padding:clamp(40px,4.6vw,74px) 6.2vw 26px;display:grid;grid-template-columns:auto 1fr;gap:8px 5vw;align-items:end}.local h2{font-size:clamp(44px,4.9vw,92px);line-height:.95}.local .topo p{max-width:52ch}.local .vira button{background:var(--v2);color:#fff}.local .vira button:hover{background:#2f5640}#palco{background:#cbc6ba!important}@media(min-width:1000px){.heroi h1{color:var(--n)}}#palco .mexe button{background:var(--p);color:var(--n)}@media(max-width:999px){.local .topo{grid-template-columns:1fr;padding:38px 16px 20px}}
+#palco .mexe button{filter:none}#palco .mexe svg,#palco .mexe svg *{stroke:var(--n)}#palco .mexe button:hover{background:var(--mh)}
